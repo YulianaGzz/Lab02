@@ -1,0 +1,11 @@
+1.- ¿Por qué declaramos los atributos como private y no como public?
+Para que los datos estén protegidos y no cualquiera los cambien directamente, así controlamos mejor como se usan.
+
+2.- ¿Qué pasaría si quitaras el super() del constructor de Perro?  
+Los datos del animal (el nombre, edad, peso) no se guardarían bien y en el objeto Perro quedaría incompleto y no tendría los valores.
+
+3.- ¿Qué ventaja tiene sobreescribir toString() en lugar de crear un método con otro nombre?  
+Que toString() ya es un método que Java reconoce en todos los objetos, si lo sobrescribimos podemos mostrar la información del objeto directamente con System.out.println(objeto). Es más práctico porque no necesitamos inventar otro método y el código queda más limpio.
+
+
+
